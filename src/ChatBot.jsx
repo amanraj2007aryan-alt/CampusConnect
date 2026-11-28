@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import "./Chatbot.css";
+import "./ChatBot.css";
 
 /* =========================================================
    CAMPUS LOCATIONS (kept in sync with App.jsx's list so the
