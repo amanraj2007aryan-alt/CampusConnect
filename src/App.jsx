@@ -16,7 +16,7 @@ import Login from "./Login";
 import LostFound from "./LostFound";
 import Events from "./Events";
 import Admin from "./Admin";
-import Chatbot from "./Chatbot";
+import Chatbot from "./ChatBot";
 
 import "./App.css";
 
